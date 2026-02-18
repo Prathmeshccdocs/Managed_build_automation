@@ -1,0 +1,3 @@
+Welcome to CCDocs, {client_name}!
+
+We're excited to have {company_name} on board.

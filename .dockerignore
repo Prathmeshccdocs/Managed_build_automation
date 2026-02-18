@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+gdrive-env/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Logs
+*.log
+finallogs.txt
+logs/
+
+# Test/Debug files
+tests/
+tt.py
+fix_drive_connection.py
+capture_webhook_payload.py
+extract_payload_from_logs.py
+
+# Temporary files
+temp_downloads/
+downloaded_contracts/
+webhook_test_captures/
+
+# Documentation
+*.md
+LOOM_VIDEO_SCRIPT.md
+
+# Utility scripts (not needed in container)
+add_slack_url.py
+download_contract_file.py
+fetch_template.py
+run_webhook.py
+sample_webhook_payload.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment (handled separately)
+.env
+.env.local
+.env.*.local
+
+# Service accounts (mounted as volumes)
+# Keep these commented out - they need to be in the image or mounted
+# *.json
+

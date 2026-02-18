@@ -1,0 +1,11 @@
+{
+  "slack_user_ids": {
+    "client_success_team": [""],
+    "jason": "U08QEL6LDLJ",
+    "bolaji": "U08U927BUNL",
+    "hr_team": [""],
+    "ccdocs_ai_helper_bot": "U0837DVP3KR"
+  },
+  "note": "Fill in Slack user IDs. User IDs start with 'U' (e.g., 'U1234567890'). Bot IDs start with 'B' (e.g., 'B1234567890')."
+}
+

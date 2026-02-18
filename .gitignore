@@ -1,0 +1,52 @@
+# Managed CC Build Project GitIgnore
+
+# Virtual Environments
+gdrive-env/
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment variables
+.env
+
+# Credentials & Tokens (JSON files)
+# Ignore all JSON by default to catch service accounts and tokens
+*.json
+# Allow configuration and example files
+!*.example.json
+!**/*.example.json
+!Phase_2/slack_config.json.example
+!Phase_3/cs_manager_config.json.example
+!Phase_2/slack_config.json
+!Phase_3/cs_manager_config.json
+!template.json
+
+# Local Folders (Temporary/Downloads/Captures)
+downloaded_contracts/
+temp_downloads/
+webhook_test_captures/
+webhook_captures/
+logs/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.sw*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

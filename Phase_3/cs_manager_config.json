@@ -1,0 +1,49 @@
+{
+  "cs_managers": [
+    {
+      "name": "Raghav D",
+      "calendar_id": "raghavd@ccdocs.com",
+      "alternate_names": [
+        "Raghav",
+        "raghav d",
+        "R. Deshwal",
+        "Raghav Deshwal",
+        "RD"
+      ],
+      "assigned_meetings": 8
+    },
+    {
+      "name": "Prathmesh K",
+      "calendar_id": "prathmeshk@ccdocs.com",
+      "alternate_names": [
+        "Prathmesh",
+        "prathmesh k",
+        "Prathmesh Kunturwar",
+        "PK"
+      ],
+      "assigned_meetings": 0
+    },
+    {
+      "name": "Divyansh K",
+      "calendar_id": "divyanshk@ccdocs.com",
+      "alternate_names": [
+        "Divyansh",
+        "divyansh k",
+        "divyansh Kumar",
+        "DK"
+      ],
+      "assigned_meetings": 2
+    }
+  ],
+  "admin_notification": {
+    "enabled": true,
+    "admin_email": "raghavd@ccdocs.com",
+    "notification_method": "log"
+  },
+  "_notes": {
+    "calendar_id_format": "For personal calendars, calendar_id is the same as the email address (e.g., raghavd@ccdocs.com)",
+    "how_to_get_calendar_id": "For Google Workspace users, use your email address as the calendar_id",
+    "how_to_share_calendar": "Calendar Settings > Share with specific people > Add service account email (managed-cc-build@managed-cc-build.iam.gserviceaccount.com) > Permission: Make changes AND manage sharing",
+    "assigned_meetings": "Tracks the number of recurring weekly meetings currently assigned to this CSM. Used for tie-breaker logic when multiple CSMs are available."
+  }
+}

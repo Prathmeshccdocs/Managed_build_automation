@@ -1,0 +1,18 @@
+{
+  "cs_managers": [
+    {
+      "name": "Manager Name",
+      "calendar_id": "manager@yourdomain.com",
+      "alternate_names": [
+        "Manager",
+        "MN"
+      ],
+      "assigned_meetings": 0
+    }
+  ],
+  "admin_notification": {
+    "enabled": true,
+    "admin_email": "admin@yourdomain.com",
+    "notification_method": "log"
+  }
+}
